@@ -122,14 +122,14 @@
             // Second Constructor
 
             //DeliveryAddress destination3 = new DeliveryAddress(
-                //"Cairo", "Tahrir Street", 15);
+            //"Cairo", "Tahrir Street", 15);
 
             //Shipment shipment2 = new Shipment(
-                //"SH-102",
-                //"Laptop",
-                //3,
-                //100,
-                //destination3
+            //"SH-102",
+            //"Laptop",
+            //3,
+            //100,
+            //destination3
             //);
 
             //Console.WriteLine("--- Second Constructor ---");
@@ -139,6 +139,46 @@
             //Console.WriteLine(shipment2.Weight);
             //Console.WriteLine(shipment2.DeliveryFee);
             //Console.WriteLine(shipment2.Destination.GetFullAddress());
+
+            #endregion
+
+
+            #region Question 4
+
+            //DeliveryAddress destination4 = new DeliveryAddress(
+                //"Cairo", "Tahrir Street", 15);
+
+            //Shipment shipment4 = new Shipment(
+                //"SH-104",
+                //"Laptop",
+                //3,
+                //100,
+                //destination4
+            //);
+
+            // Print Shipment
+
+            //Console.WriteLine("--- Original Shipment ---");
+
+            //shipment4.PrintShipment();
+
+
+            // Update Delivery Fee
+
+            //Console.WriteLine("--- After Updating Delivery Fee ---");
+
+            //shipment4.UpdateDeliveryFee(150);
+
+            //shipment4.PrintShipment();
+
+
+            // Test Invalid Delivery Fee
+
+            //Console.WriteLine("--- Invalid Delivery Fee Test ---");
+
+            //shipment4.UpdateDeliveryFee(-50);
+
+            //Console.WriteLine(shipment4.DeliveryFee);
 
             #endregion
         }
