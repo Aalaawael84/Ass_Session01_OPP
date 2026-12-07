@@ -23,7 +23,7 @@
             // Practical Question 1
 
             //DeliveryAddress address1 = new DeliveryAddress(
-                //"Cairo", "Tahrir Street", 15);
+            //"Cairo", "Tahrir Street", 15);
 
             //DeliveryAddress address2 = address1;
 
@@ -49,6 +49,58 @@
 
             //Console.WriteLine(customer1.Name);
             //Console.WriteLine(customer2.Name);
+
+            #endregion
+
+
+            #region Question 2
+
+            // Theoretical Question 2_A
+
+            // 1. Public fields can be accessed and modified directly.
+            // 2. There is no validation to prevent invalid values.
+            // 3. The class has no control over data modification.
+
+
+            // Theoretical Question 2_B
+
+            // Private fields protect data from direct access.
+            // Public properties provide controlled access to the fields.
+            // Validation ensures that only valid values are accepted.
+
+
+            // Practical Question 2
+
+            //Shipment shipment = new Shipment();
+
+            //shipment.Description = "Laptop";
+            //shipment.Weight = 3;
+
+            //shipment.Destination = new DeliveryAddress(
+                //"Cairo", "Tahrir Street", 15);
+
+
+            // Print Shipment Information
+
+            //Console.WriteLine($"Tracking Code: {shipment.TrackingCode}");
+            //Console.WriteLine($"Description: {shipment.Description}");
+            //Console.WriteLine($"Weight: {shipment.Weight} KG");
+            //Console.WriteLine($"Delivery Fee: {shipment.DeliveryFee} EGP");
+
+            //Console.WriteLine($"Destination: {shipment.Destination.GetFullAddress()}");
+
+            //Console.WriteLine($"Estimated Cost: {shipment.EstimatedCost} EGP");
+
+
+            // Test Validation
+
+            //Console.WriteLine("\n--- Validation Test ---");
+
+            //shipment.Description = "";
+            //shipment.Weight = -10;
+
+            //Console.WriteLine($"Description: {shipment.Description}");
+            //Console.WriteLine($"Weight: {shipment.Weight} KG");
 
             #endregion
         }
