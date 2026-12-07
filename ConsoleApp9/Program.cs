@@ -146,14 +146,14 @@
             #region Question 4
 
             //DeliveryAddress destination4 = new DeliveryAddress(
-                //"Cairo", "Tahrir Street", 15);
+            //"Cairo", "Tahrir Street", 15);
 
             //Shipment shipment4 = new Shipment(
-                //"SH-104",
-                //"Laptop",
-                //3,
-                //100,
-                //destination4
+            //"SH-104",
+            //"Laptop",
+            //3,
+            //100,
+            //destination4
             //);
 
             // Print Shipment
@@ -179,6 +179,31 @@
             //shipment4.UpdateDeliveryFee(-50);
 
             //Console.WriteLine(shipment4.DeliveryFee);
+
+            #endregion
+
+            #region Question 5
+
+            //DeliveryCenter center5 = new DeliveryCenter();
+
+            //Shipment shipment5A = new Shipment("SH-101");
+            //Shipment shipment5B = new Shipment("SH-102");
+
+            //Console.WriteLine(center5.AddShipment(shipment5A));
+            //Console.WriteLine(center5.AddShipment(shipment5B));
+
+            // Fill the remaining positions
+
+            //for (int i = 0; i < 8; i++)
+            //{
+                //center5.AddShipment(new Shipment($"SH-{i + 103}"));
+            //}
+
+            // Test when the center is full
+
+            //Shipment extraShipment = new Shipment("SH-111");
+
+            //Console.WriteLine(center5.AddShipment(extraShipment));
 
             #endregion
         }
