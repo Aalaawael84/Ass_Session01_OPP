@@ -77,7 +77,7 @@
             //shipment.Weight = 3;
 
             //shipment.Destination = new DeliveryAddress(
-                //"Cairo", "Tahrir Street", 15);
+            //"Cairo", "Tahrir Street", 15);
 
 
             // Print Shipment Information
@@ -101,6 +101,44 @@
 
             //Console.WriteLine($"Description: {shipment.Description}");
             //Console.WriteLine($"Weight: {shipment.Weight} KG");
+
+            #endregion
+
+            #region Question 3
+
+            // First Constructor
+
+            //Shipment shipment1 = new Shipment("SH-101");
+
+            //Console.WriteLine("--- First Constructor ---");
+
+            //Console.WriteLine(shipment1.TrackingCode);
+            //Console.WriteLine(shipment1.Description);
+            //Console.WriteLine(shipment1.Weight);
+            //Console.WriteLine(shipment1.DeliveryFee);
+            //Console.WriteLine(shipment1.Destination.GetFullAddress());
+
+
+            // Second Constructor
+
+            //DeliveryAddress destination3 = new DeliveryAddress(
+                //"Cairo", "Tahrir Street", 15);
+
+            //Shipment shipment2 = new Shipment(
+                //"SH-102",
+                //"Laptop",
+                //3,
+                //100,
+                //destination3
+            //);
+
+            //Console.WriteLine("--- Second Constructor ---");
+
+            //Console.WriteLine(shipment2.TrackingCode);
+            //Console.WriteLine(shipment2.Description);
+            //Console.WriteLine(shipment2.Weight);
+            //Console.WriteLine(shipment2.DeliveryFee);
+            //Console.WriteLine(shipment2.Destination.GetFullAddress());
 
             #endregion
         }

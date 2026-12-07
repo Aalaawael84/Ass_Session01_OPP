@@ -92,5 +92,42 @@ namespace ConsoleApp9
         }
 
         #endregion
+
+        #region Constructors
+
+        public Shipment(string trackingCode)
+        {
+            if (!string.IsNullOrWhiteSpace(trackingCode))
+            {
+                this.trackingCode = trackingCode;
+            }
+
+            Description = "Unknown";
+            Weight = 1;
+            DeliveryFee = 50;
+
+            Destination = new DeliveryAddress(
+                "Unknown", "Unknown", 0);
+        }
+
+        public Shipment(string trackingCode,
+                        string description,
+                        double weight,
+                        decimal deliveryFee,
+                        DeliveryAddress destination)
+        {
+            if (!string.IsNullOrWhiteSpace(trackingCode))
+            {
+                this.trackingCode = trackingCode;
+            }
+
+            Description = description;
+            Weight = weight;
+            DeliveryFee = deliveryFee;
+            Destination = destination;
+        }
+
+        #endregion
+
     }
 }
